@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-01T10:23:09.651Z",
+  "updatedAt": "2026-11-20T11:28:07.165Z",
   "upstream": "Catrong/phi-plugin-ill@main",
   "sets": {
     "ill-webp/ill512": {
-      "count": 328,
-      "bytes": 8250750
+      "count": 330,
+      "bytes": 8298532
     },
     "ill-webp/ill2048": {
-      "count": 328,
-      "bytes": 58021564
+      "count": 330,
+      "bytes": 58305398
     }
   },
-  "lastChangeCount": 0
+  "lastChangeCount": 2
 }
